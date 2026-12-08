@@ -1,0 +1,13 @@
+{
+  "name": "aerobot-z",
+  "version-string": "1.0",
+  "builtin-baseline": "84bab45d415d22042bd0b9081aea57f362da3f35",
+  "dependencies": [
+    "bullet3",
+    "freeglut",
+    "glew",
+    "glfw3",
+    "glm",
+    "opengl"
+  ]
+}
